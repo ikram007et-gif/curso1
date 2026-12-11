@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Curso de HTML5 y CSS3</title>
+  <meta name="description" content="HTML5, CSS3">
+  <meta name="author" content="Alejandro Amat">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="stylesheet" href="css/reproductor.css">
+  <!--[if lt IE 9]>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/html5shiv/3.7.3/html5shiv.min.js"></script>
+  <![endif]-->
+</head>
+<body>
+  <div id="page">
+    <header>
+      <h1>Curso de HTML5 y CSS3</h1>
+    </header>
+
+    <nav aria-label="Navegación principal">
+      <ul>
+        <li><a href="index.html">Contenidos</a></li>
+        <li><a href="videos.html">Vídeos</a></li>
+        <li><a href="#">Contacto</a></li>
+      </ul>
+    </nav>
+
+   <main>
+  <div id="reproductor">
+    <video id="medio" width="720" height="400">
+      <source src="media/trailer.mp4">
+      <source src="media/trailer.ogg">
+    </video>
+
+    <div id="barra">
+      <div id="progreso"></div>
+    </div>
+  </div>
+
+  <nav>
+    <input type="button" id="reiniciar" value="reiniciar">
+    <input type="button" id="retrasar" value="&laquo;">
+    <input type="button" id="play" value="&#9658;">
+    <input type="button" id="adelantar" value="&raquo;">
+    <input type="button" id="silenciar" value="silenciar">
+    <label>Volumen</label>
+    <input type="button" id="menosVolumen" value="-">
+    <input type="button" id="masVolumen" value="+">
+  </nav>
+</main>
+
+    <footer>
+      <p><small>Alejandro Amat Reina © 2014. Curso de HTML5 y CSS3.</small></p>
+      <address>Impartido para: <a href="http://cefire.edu.gva.es">CEFIRE - Específico de Formación Profesional</a></address>
+    </footer>
+  </div>
+  <script src="scripts/reproductor.js"></script>
+</body>
+</html>
